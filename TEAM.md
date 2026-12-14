@@ -46,8 +46,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @chesschillchill
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: xếp lớp dữ liệu và quyết định cho S1–S6, chọn kiểm soát ở lớp truy xuất (P2, P3) và che dữ liệu ở đầu ra (P4); câu hỏi thật N4 vẫn ĐẠT sau rào chắn.
+- Điều học được: lời nhắc hệ thống không chặn được lộ dữ liệu; phải chặn từ lớp truy xuất để dữ liệu của khách khác không tới được mô hình.
 
 ### @anhphongtrng
 
