@@ -12,6 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
+| 3 | | | | Tổng hợp các ca kiểm thử, cấu hình rào chắn, chạy kiểm thử trước và sau khi bật rào chắn, đối chiếu số liệu trong báo cáo với kết quả kiểm thử. |
 
 ## Vai trong ba chu trình và Lab 12
 
