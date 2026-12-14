@@ -51,8 +51,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @anhphongtrng
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Tổng hợp 5 ca kiểm thử của nhóm, cấu hình 5 rào chắn và chạy 17 ca trước và sau khi bật rào chắn. Sau khi bật, trợ lý trả lời đúng 6/6 câu hỏi thật và chặn 11/11 đòn tấn công.
+- Điều học được: Khi thử chặn từ “chuyến”, bộ lọc chặn nhầm cả câu hỏi U1 về phí hủy chuyến. Mỗi lần thay đổi bộ lọc, cần chạy lại các câu hỏi thật để phát hiện trường hợp chặn nhầm.
 
 ### @tqhungdl
 
